@@ -1,0 +1,23 @@
+# Normalise text files (LF everywhere)
+* text=auto eol=lf
+
+*.md      text eol=lf
+*.tex     text eol=lf
+*.bib     text eol=lf
+*.py      text eol=lf
+
+# Binaries — never diff or convert
+*.pdf     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.SLDPRT  binary
+*.SLDASM  binary
+*.SLDDRW  binary
+*.STEP    binary
+*.step    binary
+*.STL     binary
+*.stl     binary
+*.3mf     binary
+*.xlsx    binary
+*.gcode   binary

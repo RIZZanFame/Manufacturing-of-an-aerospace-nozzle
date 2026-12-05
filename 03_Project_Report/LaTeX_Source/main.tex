@@ -1,0 +1,124 @@
+% ============================================================================
+%  Innovative Manufacturing — 1 CFU course project (four-person team)
+%  Report title: FDM Additive Manufacturing of a Nozzle with Internal Cooling Channels
+%
+%  BLANK SKELETON: only the abstract and the chapter subdivision are present.
+%  Every section body is intentionally empty — the team writes the report.
+%
+%  Build:  latexmk -pdf main.tex        (or: pdflatex main.tex, twice)
+% ============================================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages --
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\fi
+\usepackage{lmodern}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+
+\hypersetup{
+  pdftitle={FDM Additive Manufacturing of a Nozzle with Internal Cooling Channels},
+  pdfsubject={Innovative Manufacturing — Course Project Report},
+}
+
+% ------------------------------------------------------- team and metadata --
+% TODO: replace the four placeholders and adjust the title before the first build.
+\title{%
+  \textbf{FDM Additive Manufacturing, Filament Calibration, and Printability\\
+  of a Nozzle with Internal Cooling Channels}\\[6pt]
+  \large Course Project Report — Innovative Manufacturing}
+\author{%
+  Student 1 --- ID 0000000\\[2pt]
+  Student 2 --- ID 0000000\\[2pt]
+  Student 3 --- ID 0000000\\[2pt]
+  Student 4 --- ID 0000000}
+\date{%
+  School of Mechanical Engineering · Tongji University\\
+  Academic year 2026--2027 · December 2026}
+
+% ============================================================================
+\begin{document}
+
+\maketitle
+
+% ============================================================================
+% ABSTRACT — write it last: one paragraph, max ~200 words.
+% ============================================================================
+\begin{abstract}
+% TODO
+\end{abstract}
+
+\newpage
+\tableofcontents
+\newpage
+
+% ============================================================================
+\section{Introduction and Motivation}
+% TODO: why internal cooling channels; why the geometry is AM-only;
+%       the NASA-style regenerative-cooling parallel; project scope and limits.
+% ============================================================================
+
+% ============================================================================
+\section{Gas-Path Sizing of the Bell Nozzle}
+% TODO: 1-D isentropic relations; Ø10 mm choked throat at 4 bar; eps = 4 -> M_e = 2.94;
+%       resulting contour dimensions.
+% ============================================================================
+
+% ============================================================================
+\section{Design for Additive Manufacturing of the Internal Cooling Channels}
+% TODO: 5 mm wall; 2.5 mm offset -> 1.4 mm skins; 6 x Ø2.2 mm teardrop channels;
+%       60 deg spiral; 12 ports; DFAM rules and CAD checks.
+% ============================================================================
+
+% ============================================================================
+\section{PETG Filament Conditioning and Calibration}
+% TODO: drying; 4-step calibration (temperature tower, pressure advance, flow ratio,
+%       dimensional cube); compensation values; calibration workbook reference.
+% ============================================================================
+
+% ============================================================================
+\section{Slicing and Printing}
+% TODO: Bambu Studio settings; 3 walls; close-holes = 0; no-support preview;
+%       port breakouts; print time and mass.
+% ============================================================================
+
+% ============================================================================
+\section{Results and Channel Integrity Test}
+% TODO: caliper measurements; throat area error; 6-channel flow/leak test table;
+%       photos of the printed part.
+% ============================================================================
+
+% ============================================================================
+\section{Conclusions}
+% TODO: can FDM make the internal cooling channels? which DFAM rules mattered?
+%       what would be done with more time.
+% ============================================================================
+
+\clearpage
+\appendix
+
+% ============================================================================
+\section{Raw Measurement Data}
+% TODO: calibration readings, dimensional checks, channel test log.
+% ============================================================================
+
+% ============================================================================
+\section{Peer Contribution Statement}
+% TODO: signed table, four members, real hours and contribution percentages.
+% ============================================================================
+
+\end{document}
