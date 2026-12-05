@@ -97,9 +97,9 @@ A spiral cooling passage 2.5 mm inside a curved 5 mm wall cannot be made by turn
 | # | Person | Workstream | Owns | Report section | ≈ h |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **P1** |Gigi | **CAD & channel design** | `04_Nozzle_C_Channeled` `.SLDPRT` → `.STEP` + `.STL` | §3 DFAM | 7.0 |
-| **P2** | ____________ | **Filament & calibration** | PETG drying + 4-step calibration + Excel log | §4 Calibration | 5.5 |
+| **P2** | Fede | **Filament & calibration** | PETG drying + 4-step calibration + Excel log | §4 Calibration | 5.5 |
 | **P3** | Matte | **Slicing & printing** | `.3mf`, the print, post-processing, photos | §5 Slicing/printing | 6.0 |
-| **P4** | ____________ | **Channel test, metrology, report** | flow/leak test, measurements, PDF, peer statement | §1, §2, §6, integration | 6.0 |
+| **P4** | Anita | **Channel test, metrology, report** | flow/leak test, measurements, PDF, peer statement | §1, §2, §6, integration | 6.0 |
 
 **Everybody:** writes their own section draft, joins the daily 10-min sync, signs the peer statement with real hours.
 
