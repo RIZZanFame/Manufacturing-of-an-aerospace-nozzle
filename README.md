@@ -25,11 +25,11 @@ manufacturing: conventional manufacturing needs multi-piece construction or spec
 produce them, whereas a layer-based process builds the passage and the part together. This
 project transfers the idea to a bench-scale polymer component and asks whether fused deposition
 modelling (FDM) in PETG can produce an internal cooling passage that is open, dimensionally
-accurate and leak-tight. After calibrating the filament, the team prints a bell nozzle with a
-Ø10 mm throat and six spiral channels embedded in a 5 mm wall, inspects the printed dimensions
-and runs a water flow-and-leak test on every channel. A channel that prints closed or leaks is
-reported as a result in its own right, because the purpose of the work is to establish which
-design rules for additive manufacturing decide the outcome.
+accurate and leak-tight. After calibrating the filament, the team prints a bell nozzle with six
+spiral cooling channels embedded in its wall, inspects the printed dimensions and runs a water
+flow-and-leak test on every channel. A channel that prints closed or leaks is reported as a result
+in its own right, because the purpose of the work is to establish which design rules for additive
+manufacturing decide the outcome.
 
 ## Background
 
@@ -75,14 +75,14 @@ open, dimensionally accurate and leak-tight?* It produces three deliverables.
 
 ## Part and process
 
-The specification below is the design intent recorded in the roadmap. Final values are confirmed
-against the CAD model and the slicer before printing.
+The gas-path and channel layout follow the roadmap, but all CAD dimensions are being finalised
+by P1. Values marked *pending* will be entered once the model is frozen.
 
 | Item | Specification |
 | :--- | :--- |
-| Gas path | Parabolic bell nozzle with area ratio 4.0, throat Ø10.00 mm, exit Ø20.00 mm, sized with one-dimensional isentropic relations [8] |
-| Cooling channels | Six channels, Ø2.2 mm, spiralling inside the wall, with twelve radial ports |
-| Structure | 5.00 mm wall at the inlet, Ø40 mm outer body, Ø54 mm mounting flange, 38.75 mm high |
+| Gas path | Parabolic bell nozzle with area ratio 4.0, sized with one-dimensional isentropic relations [8]; throat and exit diameters *pending* |
+| Cooling channels | Six channels, diameter *pending*, spiralling inside the wall, with twelve radial ports |
+| Structure | Wall thickness, outer body diameter, flange and overall height *pending* |
 | Material | PETG |
 | Build orientation | Flange on the build plate, no supports |
 | Slicing (planned) | Bambu Studio, 0.12 mm layers, three walls, 15 % gyroid infill |
