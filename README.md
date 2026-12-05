@@ -25,8 +25,9 @@ manufacturing: conventional manufacturing needs multi-piece construction or spec
 produce them, whereas a layer-based process builds the passage and the part together. This
 project transfers the idea to a bench-scale polymer component and asks whether fused deposition
 modelling (FDM) in PETG can produce an internal cooling passage that is open, dimensionally
-accurate and leak-tight. After calibrating the filament, the team prints a bell nozzle with six
-spiral cooling channels embedded in its wall, inspects the printed dimensions and runs a water
+accurate and leak-tight. After calibrating the filament, the team prints a scaled replica of the
+RS-25 main combustion chamber and the first part of its bell, with eight helical cooling channels
+embedded in a conformal wall, inspects the printed dimensions and runs a water
 flow-and-leak test on every channel. A channel that prints closed or leaks is reported as a result
 in its own right, because the purpose of the work is to establish which design rules for additive
 manufacturing decide the outcome.
@@ -55,7 +56,7 @@ open, dimensionally accurate and leak-tight?* It produces three deliverables.
 | # | Deliverable | Stored in |
 | :--- | :--- | :--- |
 | 1 | Written report, about 8–9 pages, weighted towards additive manufacturing and printing | `03_Project_Report/LaTeX_Source/` |
-| 2 | One printed bell nozzle with internal cooling channels, kept as the physical demonstration | `02_CAD_and_Slicing/` |
+| 2 | One printed RS-25-style thrust chamber with internal helical cooling channels, kept as the physical demonstration | `02_CAD_and_Slicing/` |
 | 3 | Peer contribution statement with the hours actually worked, signed by all four members | Appendix B of the report |
 
 ## Scope
@@ -75,17 +76,20 @@ open, dimensionally accurate and leak-tight?* It produces three deliverables.
 
 ## Part and process
 
-The gas-path and channel layout follow the roadmap, but all CAD dimensions are being finalised
-by P1. Values marked *pending* will be entered once the model is frozen.
+The geometry follows the proportions of the NASA RS-25 main combustion chamber (contraction ratio 3,
+chamber length 1.40 throat diameters, area ratio 5 at the end of the chamber) and continues along
+the engine's Rao bell to a flat exit. All values come from `03_Project_Report/Scripts/nozzle_geometry.py`;
+sources and assumptions are listed in [ROADMAP.md](ROADMAP.md#1-what-we-build). Final values are
+confirmed when the CAD is frozen.
 
 | Item | Specification |
 | :--- | :--- |
-| Gas path | Parabolic bell nozzle with area ratio 4.0, sized with one-dimensional isentropic relations [8]; throat and exit diameters *pending* |
-| Cooling channels | Six channels, diameter *pending*, spiralling inside the wall, with twelve radial ports |
-| Structure | Wall thickness, outer body diameter, flange and overall height *pending* |
+| Gas path | RS-25-proportioned chamber (Ø51.96 mm, contraction ratio 3) → throat Ø30.00 mm → 80 % Rao bell of the full engine (ε 69.5) cut flat at Ø112.93 mm (ε 14.17); one-dimensional isentropic relations [8] |
+| Cooling channels | Eight Ø3.5 mm teardrop channels, constant 25° helix, 100.7° twist, with sixteen radial ports |
+| Structure | Conformal 7.5 mm wall (2.0 mm skins), height 120 mm, flange Ø87 × 6 mm, ≈ 288 g |
 | Material | PETG |
 | Build orientation | Flange on the build plate, no supports |
-| Slicing (planned) | Bambu Studio, 0.12 mm layers, three walls, 15 % gyroid infill |
+| Slicing (planned) | Bambu Lab H2D, 0.2 mm nozzle, 0.08 mm layers, five walls, 25 % gyroid infill (0.4 mm / 0.12 mm fallback) |
 
 ## Method
 
@@ -97,7 +101,7 @@ test.
 | 1 | Filament conditioning and calibration | Drying record, temperature tower, pressure-advance and flow-ratio calibration, dimensional test cube, process parameters handed over to slicing | P2 |
 | 2 | CAD and channel design | Parametric SolidWorks model, STEP and STL exports, section checks of the wall around each channel | P1 |
 | 3 | Slicing and printing | Bambu Studio project and sliced plate, toolpath verification, printed part, photographs | P3 |
-| 4 | Channel test, metrology and reporting | Flow and leak test on all six channels, dimensional inspection, report, peer contribution statement | P4 |
+| 4 | Channel test, metrology and reporting | Flow and leak test on all eight channels, dimensional inspection, report, peer contribution statement | P4 |
 
 ## Team
 

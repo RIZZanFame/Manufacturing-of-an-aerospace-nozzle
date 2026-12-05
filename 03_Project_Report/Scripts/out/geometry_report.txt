@@ -1,0 +1,35 @@
+== Ugello camera RS-25 in scala: gola D30.0 mm ==
+Camera D51.96  gola D30.00  fine camera RS-25 D67.08 (eps=5) a z=74.81
+Uscita pezzo D112.93 (eps=14.17) a z=120.00, faccia piatta; angolo parete all'uscita 24.7 deg
+Quote z: fine cilindro 12.93, gola 42.00, uscita 120.00 (altezza totale)
+Parete sagomata 7.5 mm = pelle int 2.0 + canale D3.5 + pelle est 2.0
+Esterno: max D129.4, flangia D87.0 x 6.0
+Max angolo parete dalla verticale: 32.2 deg (sbalzo <= 45 ok)
+Canali: 8 x D3.5 goccia, beta 25 deg, z 8.5->114.0
+  rotazione totale 100.7 deg, lunghezza canale 127.7 mm
+  max inclinazione canale dalla verticale 39.9 deg
+  costola minima alla gola 10.86 mm
+  pelle interna min 2.00 / pelle esterna min 2.00 mm (cerchio)
+Volume ~227 cm3, massa PETG ~288 g
+  tempo a 1.5 mm3/s medi: ~42 h
+  tempo a 2.5 mm3/s medi: ~25 h
+  tempo a 4.0 mm3/s medi: ~16 h
+Gas: eps=14.17 -> Me=4.32, pe/p0=0.0043; con p0=4 bar pe=17 mbar
+CSV scritti in out
+
+Angoli Rao (eps_full=69.5, 80 %): theta_n=32.28, theta_e=7.31
+Punti chiave del profilo interno (r, z) [mm], z=0 faccia iniettore:
+  A inizio cilindro                        r=  25.981  z=   0.000
+  B fine cilindro                          r=  25.981  z=  12.933
+  C fine raccordo R15.00                   r=  23.971  z=  20.433
+  D inizio raccordo R22.50                 r=  18.014  z=  30.750
+  T gola                                   r=  15.000  z=  42.000
+  N fine raccordo R5.730                   r=  15.886  z=  45.060
+  Q' vertice conica N->E (rho 0.5)         r=  38.279  z=  80.511
+  Q controllo campana completa             r= 100.492  z= 178.998
+  Efull uscita ugello completo             r= 125.050  z= 370.570
+  M fine camera RS-25 (eps=5)              r=  33.541  z=  74.808
+  E uscita pezzo (taglio piatto)           r=  56.467  z= 120.000
+Canale: primo punto z=8.73 a 0 deg, ultimo punto z=112.17 a 100.7 deg -> porte a queste quote
+Per lo sketch (faccia piatta): campana N -> E+ (63.160, 135.000), angolo 23.37 deg, vertice conica Q+ (42.492, 87.180); poi offset e taglio a z=120
+Continuita' tangente: salto massimo di pendenza tra punti consecutivi 1.61 deg
